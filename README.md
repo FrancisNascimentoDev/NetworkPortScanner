@@ -81,4 +81,7 @@ Arquitetura limpa
 
 Pipeline de geração de relatórios
 
+
 ⚠ Utilize apenas em ambientes autorizados.
+
+![Image](https://github.com/user-attachments/assets/f005e657-e858-4bc1-aed8-3ff7c5af43e7)
